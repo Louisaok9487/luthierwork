@@ -1,0 +1,5 @@
+{
+  "name": "LuthierLab: The Virtual Workbench",
+  "description": "An interactive training simulator for junior guitar luthiers. Diagnose issues, select the right tools, and learn repair techniques for acoustic and electric guitars.",
+  "requestFramePermissions": []
+}
